@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>กิจกรรมและเกียรติบัตร | เจษฎา คงพา</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="script.js"></script>
+</head>
+<body data-page="activities">
+<div id="navbar"></div>
+
+<main class="max-w-6xl mx-auto px-4 pt-12">
+  <h1 class="text-4xl font-extrabold border-b-8 border-cherry inline-block">กิจกรรมและเกียรติบัตร</h1>
+
+  <h2 class="text-2xl font-bold mt-10 mb-6">แกลเลอรีกิจกรรม</h2>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+    <!-- เปลี่ยนเป็นรูปกิจกรรม: images/activity1.jpg -->
+    <img data-lightbox src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80" alt="ค่ายวิชาการ" class="panel panel-g w-full aspect-video object-cover">
+    <!-- เปลี่ยนเป็นรูปกิจกรรม: images/activity2.jpg -->
+    <img data-lightbox src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมจิตอาสา" class="panel panel-r w-full aspect-video object-cover">
+    <!-- เปลี่ยนเป็นรูปกิจกรรม: images/activity3.jpg -->
+    <img data-lightbox src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมชมรม" class="panel panel-b w-full aspect-video object-cover">
+    <!-- เปลี่ยนเป็นรูปกิจกรรม: images/activity4.jpg -->
+    <img data-lightbox src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="การแข่งขันวิชาการ" class="panel panel-g w-full aspect-video object-cover">
+    <!-- เปลี่ยนเป็นรูปกิจกรรม: images/activity5.jpg -->
+    <img data-lightbox src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=800&q=80" alt="เยี่ยมชมมหาวิทยาลัย" class="panel panel-r w-full aspect-video object-cover">
+    <!-- เปลี่ยนเป็นรูปกิจกรรม: images/activity6.jpg -->
+    <img data-lightbox src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=800&q=80" alt="ติวหนังสือให้รุ่นน้อง" class="panel panel-b w-full aspect-video object-cover">
+  </div>
+
+  <h2 class="text-2xl font-bold mt-16 mb-2">เกียรติบัตร</h2>
+  <p class="mb-6 text-sm">คลิกที่รูปเพื่อดูภาพขนาดใหญ่</p>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+    <!-- เปลี่ยนเป็นรูปเกียรติบัตร: images/cert1.jpg -->
+    <img data-lightbox src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรชนะเลิศโครงงานวิทย์" class="panel panel-g w-full aspect-square object-cover">
+    <!-- เปลี่ยนเป็นรูปเกียรติบัตร: images/cert2.jpg -->
+    <img data-lightbox src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรค่ายวิชาการ" class="panel panel-r w-full aspect-square object-cover">
+    <!-- เปลี่ยนเป็นรูปเกียรติบัตร: images/cert3.jpg -->
+    <img data-lightbox src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรการเขียนเรียงความ" class="panel panel-b w-full aspect-square object-cover">
+    <!-- เปลี่ยนเป็นรูปเกียรติบัตร: images/cert4.jpg -->
+    <img data-lightbox src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรจิตอาสา" class="panel panel-g w-full aspect-square object-cover">
+  </div>
+</main>
+
+<!-- Lightbox -->
+<div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/85 items-center justify-center p-4 cursor-zoom-out" role="dialog" aria-modal="true">
+  <img id="lbImg" src="" alt="รูปขยาย" class="max-h-[90vh] max-w-full border-4 border-white">
+</div>
+
+<div id="footer"></div>
+</body>
+</html>

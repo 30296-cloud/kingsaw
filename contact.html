@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ | เจษฎา คงพา</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="script.js"></script>
+</head>
+<body data-page="contact">
+<div id="navbar"></div>
+
+<main class="max-w-6xl mx-auto px-4 pt-12">
+  <h1 class="text-4xl font-extrabold border-b-8 border-mint inline-block">ติดต่อฉัน</h1>
+
+  <div class="mt-10 grid md:grid-cols-2 gap-10">
+    <section class="panel panel-b p-6 space-y-4">
+      <h2 class="text-2xl font-bold">ช่องทางติดต่อ</h2>
+      <p>📧 <b>อีเมล:</b> jesada@example.com</p>
+      <p>📞 <b>โทร:</b> 08x-xxx-xxxx</p>
+      <p>💬 <b>Line:</b> @jesada</p>
+      <p>📷 <b>Instagram:</b> @jesada.art</p>
+      <div class="pt-2">
+        <p class="font-semibold mb-2">สแกน QR Code เพิ่มเพื่อน Line</p>
+        <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qrcode.png (ตัวอย่างนี้สร้างจาก api.qrserver.com ไม่ใช่ Unsplash) -->
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/~jesada" alt="QR Code Line" class="w-40 aspect-square object-cover border-[3px] border-ink">
+      </div>
+    </section>
+
+    <section class="panel panel-r p-6">
+      <h2 class="text-2xl font-bold">ส่งข้อความหาฉัน</h2>
+      <form id="contactForm" class="mt-4 space-y-4">
+        <div><label for="n" class="font-semibold">ชื่อ</label>
+          <input id="n" required class="w-full border-[3px] border-ink p-2 mt-1"></div>
+        <div><label for="e" class="font-semibold">อีเมล</label>
+          <input id="e" type="email" required class="w-full border-[3px] border-ink p-2 mt-1"></div>
+        <div><label for="m" class="font-semibold">ข้อความ</label>
+          <textarea id="m" rows="5" required class="w-full border-[3px] border-ink p-2 mt-1"></textarea></div>
+        <button type="submit" class="btn bg-mint">ส่งข้อความ</button>
+        <p id="formOk" class="hidden font-semibold text-mint bg-ink p-2">ส่งข้อความแล้ว ขอบคุณที่ติดต่อมา</p>
+      </form>
+    </section>
+  </div>
+</main>
+
+<div id="footer"></div>
+</body>
+</html>
